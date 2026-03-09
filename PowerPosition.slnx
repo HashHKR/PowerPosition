@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PowerPosition.Services/PowerPosition.Services.csproj" />
+  <Project Path="PowerPosition.Tests/PowerPosition.Tests.csproj" />
+  <Project Path="PowerPosition/PowerPosition.csproj" />
+</Solution>
